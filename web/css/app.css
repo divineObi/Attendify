@@ -1,0 +1,47 @@
+*{
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item a {
+    border-bottom: 2px solid white;
+    width: fit-content;
+    border-radius: 0%;
+}
+
+.nav-item:hover {
+    letter-spacing: .25rem;
+    border-bottom: transparent;
+    transition: ease-in-out .5s;
+}
+
+.buttonEffect:hover {
+    letter-spacing: .25rem;
+    border: transparent;
+    transition: ease-in-out .5s;
+}
+
+.form {
+    width: 25.38rem;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.inputs {
+    flex-shrink: 0;
+/*    background: rgba(217, 217, 217, 0.00) !important;*/
+    height: 3.5rem !important;
+    border-radius: 0.9rem !important;
+}
+@media (min-width: 768px) {
+    .nav-margin {
+    margin-left: 300px;
+    padding-bottom: 40px;
+    } 
+}
+
+
+
+
